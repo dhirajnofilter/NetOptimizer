@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="How it works: Diagnose, Optimize, Game Mode, Restore"><title>How it works: Diagnose, Optimize, Game Mode, Restore</title>
+<rect x="0.5" y="0.5" width="959" height="299" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="32" y="44" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3" text-anchor="start" >How it works</text>
+<text x="32" y="70" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#8b949e" text-anchor="start" >Measure first, change only what helps, and keep a way back.</text>
+<rect x="32" y="96" width="200" height="176" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="32" y="96" width="200" height="4" rx="2" fill="#56d4dd"/>
+<circle cx="62" cy="132" r="15" fill="none" stroke="#56d4dd" stroke-width="2"/>
+<text x="62" y="137" font-family="Cascadia Mono, Consolas, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle" >1</text>
+<text x="86" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="start" >Diagnose</text>
+<text x="50" y="176" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >11 read-only checks: router,</text>
+<text x="50" y="195" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >internet, game server, real</text>
+<text x="50" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >UDP loss, DNS, MTU, route.</text>
+<text x="50" y="233" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >Plain-English findings.</text>
+<path d="M238 184 h18 m-6 -6 l6 6 l-6 6" fill="none" stroke="#8b949e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="264" y="96" width="200" height="176" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="264" y="96" width="200" height="4" rx="2" fill="#338ced"/>
+<circle cx="294" cy="132" r="15" fill="none" stroke="#338ced" stroke-width="2"/>
+<text x="294" y="137" font-family="Cascadia Mono, Consolas, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle" >2</text>
+<text x="318" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="start" >Optimize</text>
+<text x="282" y="176" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >Only fixes that apply to</text>
+<text x="282" y="195" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >this PC. See every change</text>
+<text x="282" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >before it happens; nothing</text>
+<text x="282" y="233" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >changes until you confirm.</text>
+<path d="M470 184 h18 m-6 -6 l6 6 l-6 6" fill="none" stroke="#8b949e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="496" y="96" width="200" height="176" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="496" y="96" width="200" height="4" rx="2" fill="#3fb950"/>
+<circle cx="526" cy="132" r="15" fill="none" stroke="#3fb950" stroke-width="2"/>
+<text x="526" y="137" font-family="Cascadia Mono, Consolas, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle" >3</text>
+<text x="550" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="start" >Game Mode</text>
+<text x="514" y="176" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >While a game runs: upload</text>
+<text x="514" y="195" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >shaper, Wi-Fi scan lock,</text>
+<text x="514" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >paused downloads. Turns</text>
+<text x="514" y="233" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >itself on and off.</text>
+<path d="M702 184 h18 m-6 -6 l6 6 l-6 6" fill="none" stroke="#8b949e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="728" y="96" width="200" height="176" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="728" y="96" width="200" height="4" rx="2" fill="#d2a8ff"/>
+<circle cx="758" cy="132" r="15" fill="none" stroke="#d2a8ff" stroke-width="2"/>
+<text x="758" y="137" font-family="Cascadia Mono, Consolas, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle" >4</text>
+<text x="782" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="start" >Restore</text>
+<text x="746" y="176" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >Every original value is</text>
+<text x="746" y="195" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >saved first. Undo one area</text>
+<text x="746" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >or everything, exactly as</text>
+<text x="746" y="233" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >it was.</text>
+</svg>

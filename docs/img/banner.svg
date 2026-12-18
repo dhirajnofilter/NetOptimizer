@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="NetOptimizer - find, fix and stop lag in online games"><title>NetOptimizer - find, fix and stop lag in online games</title>
+<rect x="0.5" y="0.5" width="1279" height="339" rx="14" fill="#0d1117" stroke="#30363d"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11192a"/><stop offset="1" stop-color="#0d1117"/></linearGradient><linearGradient id="logo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56d4dd"/><stop offset="1" stop-color="#3fb950"/></linearGradient></defs>
+<rect x="1" y="1" width="1278" height="338" rx="14" fill="url(#g)"/>
+<rect x="64" y="74" width="64" height="64" rx="16" fill="url(#logo)"/>
+<polyline points="76,112 88,112 94,96 102,124 108,104 116,104" fill="none" stroke="#0d1117" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="148" y="124" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#e6edf3" text-anchor="start" >NetOptimizer</text>
+<text x="66" y="188" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#e6edf3" text-anchor="start" >Find, fix and stop lag in online games.</text>
+<text x="66" y="222" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#8b949e" text-anchor="start" >For any Windows 10/11 PC and any network adapter. Every change can be undone.</text>
+<rect x="66" y="252" width="96" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="113.8" y="273" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#e6edf3" text-anchor="middle" >Diagnose</text>
+<rect x="171.6" y="252" width="96" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="219.39999999999998" y="273" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#e6edf3" text-anchor="middle" >Optimize</text>
+<rect x="277.2" y="252" width="105" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="329.59999999999997" y="273" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#e6edf3" text-anchor="middle" >Game Mode</text>
+<rect x="392.0" y="252" width="86" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="435.2" y="273" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#e6edf3" text-anchor="middle" >Restore</text>
+<line x1="760" x2="1220" y1="270" y2="270" stroke="#30363d"/>
+<polyline points="760.0,260.3 765.2,261.8 770.5,262.3 775.7,262.4 780.9,256.5 786.1,255.4 791.4,243.8 796.6,244.8 801.8,236.9 807.0,245.7 812.3,246.2 817.5,210.2 822.7,213.3 828.0,196.5 833.2,108.9 838.4,205.8 843.6,229.4 848.9,232.7 854.1,219.3 859.3,223.1 864.5,233.7 869.8,223.8 875.0,232.0 880.2,223.3 885.5,226.3 890.7,230.7 895.9,216.3 901.1,228.0 906.4,102.1 916.8,102.9 922.0,198.7 927.3,187.7 932.5,204.0 937.7,151.5 943.0,199.0 948.2,151.5 953.4,222.7 958.6,231.1 963.9,253.0 969.1,191.7 974.3,225.7 979.5,255.6 984.8,238.1 990.0,234.2" fill="none" stroke="#e76624" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="990.0,262.3 994.9,260.0 999.8,262.2 1004.7,258.4 1009.6,260.1 1014.5,261.3 1019.4,260.7 1024.3,261.0 1029.1,261.9 1034.0,262.1 1038.9,261.4 1043.8,260.8 1048.7,260.5 1053.6,262.0 1058.5,262.4 1063.4,262.1 1068.3,261.7 1073.2,262.2 1078.1,261.6 1083.0,260.8 1087.9,261.8 1092.8,262.4 1097.7,261.2 1102.6,262.3 1107.4,259.9 1112.3,261.4 1117.2,248.7 1122.1,256.0 1127.0,228.3 1131.9,235.7 1136.8,261.1 1141.7,256.2 1146.6,261.8 1151.5,261.9 1156.4,261.5 1161.3,262.2 1166.2,258.8 1171.1,251.8 1176.0,255.2 1180.9,259.5 1185.7,262.3 1190.6,259.6 1195.5,261.0 1200.4,261.5 1205.3,262.3 1210.2,255.7 1215.1,261.9 1220.0,260.5" fill="none" stroke="#338ced" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="990.0" x2="990.0" y1="90" y2="276" stroke="#8b949e" stroke-dasharray="3 4"/>
+<text x="1000.0" y="104" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="start" >Game Mode on</text>
+<text x="760" y="296" font-family="Cascadia Mono, Consolas, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start" >uploading: 180 ms</text>
+<text x="1220" y="296" font-family="Cascadia Mono, Consolas, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#8b949e" text-anchor="end" >36 ms</text>
+</svg>

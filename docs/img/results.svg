@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-label="Results: median ping while uploading 180 to 36 ms; worst 5% 488 to 118 ms"><title>Results: median ping while uploading 180 to 36 ms; worst 5% 488 to 118 ms</title>
+<rect x="0.5" y="0.5" width="959" height="149" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="32" y="22" width="283" height="106" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="52.0" y="66" font-family="Cascadia Mono, Consolas, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" fill="#e6edf3" text-anchor="start" >180 → 36 ms</text>
+<text x="52.0" y="92" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#8b949e" text-anchor="start" >median ping while uploading</text>
+<circle cx="57" cy="110" r="4" fill="#3fb950"/>
+<text x="68.0" y="114" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="start" >80% lower</text>
+<rect x="339" y="22" width="283" height="106" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="358.6666666666667" y="66" font-family="Cascadia Mono, Consolas, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" fill="#e6edf3" text-anchor="start" >488 → 118 ms</text>
+<text x="358.6666666666667" y="92" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#8b949e" text-anchor="start" >worst 5% of pings</text>
+<circle cx="364" cy="110" r="4" fill="#3fb950"/>
+<text x="374.6666666666667" y="114" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="start" >76% lower</text>
+<rect x="645" y="22" width="283" height="106" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="665.3333333333334" y="66" font-family="Cascadia Mono, Consolas, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" fill="#e6edf3" text-anchor="start" >29 Mbps</text>
+<text x="665.3333333333334" y="92" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#8b949e" text-anchor="start" >upload keeps running</text>
+<circle cx="670" cy="110" r="4" fill="#3fb950"/>
+<text x="681.3333333333334" y="114" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="start" >capped at 60%, no lag</text>
+</svg>

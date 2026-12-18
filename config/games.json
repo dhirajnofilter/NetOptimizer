@@ -1,0 +1,47 @@
+{
+  "_comment": "Game catalog for NetOptimizer. Add a game by adding an entry: its exe name(s) get a DSCP 46 QoS tag and are watched by Game Mode.",
+  "games": {
+    "valorant":     {"name": "VALORANT",            "processes": ["VALORANT-Win64-Shipping.exe"], "launcher": "riot"},
+    "lol":          {"name": "League of Legends",   "processes": ["League of Legends.exe"], "launcher": "riot"},
+    "cs2":          {"name": "Counter-Strike 2",    "processes": ["cs2.exe"]},
+    "dota2":        {"name": "Dota 2",              "processes": ["dota2.exe"]},
+    "fortnite":     {"name": "Fortnite",            "processes": ["FortniteClient-Win64-Shipping.exe"]},
+    "apex":         {"name": "Apex Legends",        "processes": ["r5apex.exe", "r5apex_dx12.exe"]},
+    "overwatch":    {"name": "Overwatch 2",         "processes": ["Overwatch.exe"]},
+    "r6":           {"name": "Rainbow Six Siege",   "processes": ["RainbowSix.exe", "RainbowSix_Vulkan.exe"]},
+    "rocketleague": {"name": "Rocket League",       "processes": ["RocketLeague.exe"]},
+    "pubg":         {"name": "PUBG: Battlegrounds", "processes": ["TslGame.exe"]},
+    "cod":          {"name": "Call of Duty",        "processes": ["cod.exe"]},
+    "marvelrivals": {"name": "Marvel Rivals",       "processes": ["Marvel-Win64-Shipping.exe"]}
+  },
+  "regions": [
+    {"id": "ap-south-1",     "name": "Mumbai"},
+    {"id": "ap-southeast-1", "name": "Singapore"},
+    {"id": "ap-east-1",      "name": "Hong Kong"},
+    {"id": "ap-northeast-1", "name": "Tokyo"},
+    {"id": "ap-northeast-2", "name": "Seoul"},
+    {"id": "ap-southeast-2", "name": "Sydney"},
+    {"id": "me-south-1",     "name": "Bahrain"},
+    {"id": "me-central-1",   "name": "UAE"},
+    {"id": "eu-central-1",   "name": "Frankfurt"},
+    {"id": "eu-west-1",      "name": "Ireland"},
+    {"id": "eu-west-2",      "name": "London"},
+    {"id": "eu-west-3",      "name": "Paris"},
+    {"id": "eu-north-1",     "name": "Stockholm"},
+    {"id": "eu-south-1",     "name": "Milan"},
+    {"id": "us-east-1",      "name": "N. Virginia"},
+    {"id": "us-east-2",      "name": "Ohio"},
+    {"id": "us-west-1",      "name": "N. California"},
+    {"id": "us-west-2",      "name": "Oregon"},
+    {"id": "ca-central-1",   "name": "Canada"},
+    {"id": "sa-east-1",      "name": "Sao Paulo"},
+    {"id": "af-south-1",     "name": "Cape Town"}
+  ],
+  "riot_pod_regions": {
+    "mumbai": "ap-south-1", "singapore": "ap-southeast-1", "hongkong": "ap-east-1", "tokyo": "ap-northeast-1",
+    "seoul": "ap-northeast-2", "sydney": "ap-southeast-2", "bahrain": "me-south-1", "frankfurt": "eu-central-1",
+    "london": "eu-west-2", "paris": "eu-west-3", "stockholm": "eu-north-1", "ireland": "eu-west-1",
+    "virginia": "us-east-1", "ohio": "us-east-2", "oregon": "us-west-2", "california": "us-west-1",
+    "norcal": "us-west-1", "saopaulo": "sa-east-1"
+  }
+}

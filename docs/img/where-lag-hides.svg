@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-label="Where lag hides: your PC, Wi-Fi, router, ISP, internet, game server"><title>Where lag hides: your PC, Wi-Fi, router, ISP, internet, game server</title>
+<rect x="0.5" y="0.5" width="959" height="329" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="32" y="44" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3" text-anchor="start" >Where lag hides, and what NetOptimizer does about it</text>
+<text x="32" y="70" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#8b949e" text-anchor="start" >Every hop between you and the game server is measured, so you know whose problem it is.</text>
+<line x1="107" x2="853" y1="116" y2="116" stroke="#30363d" stroke-width="2"/>
+<circle cx="107" cy="116" r="9" fill="#0d1117" stroke="#56d4dd" stroke-width="2.5"/>
+<text x="106.66666666666667" y="154" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Your PC</text>
+<text x="106.66666666666667" y="180" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >NIC power saving,</text>
+<text x="106.66666666666667" y="197" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >coalescing, stack</text>
+<text x="106.66666666666667" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >settings other tools</text>
+<text x="106.66666666666667" y="231" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >broke</text>
+<rect x="40" y="266" width="133" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="106.66666666666667" y="288" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3" text-anchor="middle" >Optimize fixes</text>
+<circle cx="256" cy="116" r="9" fill="#0d1117" stroke="#56d4dd" stroke-width="2.5"/>
+<text x="256.0" y="154" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Wi-Fi</text>
+<text x="256.0" y="180" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >background scans</text>
+<text x="256.0" y="197" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >(1-2 s lag bursts),</text>
+<text x="256.0" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >roaming, 2.4 GHz</text>
+<rect x="189" y="266" width="133" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="256.0" y="288" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3" text-anchor="middle" >Wi-Fi scan lock</text>
+<circle cx="405" cy="116" r="9" fill="#0d1117" stroke="#56d4dd" stroke-width="2.5"/>
+<text x="405.33333333333337" y="154" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Router</text>
+<text x="405.33333333333337" y="180" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >bufferbloat: a full</text>
+<text x="405.33333333333337" y="197" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >upload queue</text>
+<text x="405.33333333333337" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >delays every game</text>
+<text x="405.33333333333337" y="231" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >packet</text>
+<rect x="339" y="266" width="133" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="405.33333333333337" y="288" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3" text-anchor="middle" >upload shaper</text>
+<circle cx="555" cy="116" r="9" fill="#0d1117" stroke="#56d4dd" stroke-width="2.5"/>
+<text x="554.6666666666666" y="154" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >ISP</text>
+<text x="554.6666666666666" y="180" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >loss starting at an</text>
+<text x="554.6666666666666" y="197" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >ISP hop, CGNAT,</text>
+<text x="554.6666666666666" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >DS-Lite tunnels</text>
+<rect x="488" y="266" width="133" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="554.6666666666666" y="288" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3" text-anchor="middle" >path analysis</text>
+<circle cx="704" cy="116" r="9" fill="#0d1117" stroke="#56d4dd" stroke-width="2.5"/>
+<text x="704.0" y="154" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Internet</text>
+<text x="704.0" y="180" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >slow or lossy route</text>
+<text x="704.0" y="197" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >to the game region</text>
+<rect x="637" y="266" width="133" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="704.0" y="288" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3" text-anchor="middle" >route check</text>
+<circle cx="853" cy="116" r="9" fill="#0d1117" stroke="#56d4dd" stroke-width="2.5"/>
+<text x="853.3333333333334" y="154" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Game server</text>
+<text x="853.3333333333334" y="180" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >real UDP loss, ping,</text>
+<text x="853.3333333333334" y="197" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >the game's own</text>
+<text x="853.3333333333334" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e" text-anchor="middle" >loss counters</text>
+<rect x="787" y="266" width="133" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="853.3333333333334" y="288" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3" text-anchor="middle" >UDP test + logs</text>
+</svg>

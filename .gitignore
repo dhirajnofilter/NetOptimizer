@@ -1,0 +1,8 @@
+# Created on each PC while NetOptimizer runs: settings, undo journal, reports. Never commit them.
+state/
+backups/
+logs/
+
+# Python
+__pycache__/
+*.pyc
