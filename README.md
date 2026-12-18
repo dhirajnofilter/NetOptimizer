@@ -28,7 +28,9 @@ It runs in a terminal window, needs only Python, and works with any network adap
 Realtek, Killer, MediaTek, Qualcomm, USB dongles) in any Windows language.
 
 <p align="center">
-  <img src="docs/img/home.png" alt="The NetOptimizer home screen: menu, live ping graphs to the router, the internet and the game region, the last diagnosis and Game Mode status" width="100%">
+  <a href="docs/media/netoptimizer-2.1.mp4"><img src="docs/media/netoptimizer-2.1.gif" alt="NetOptimizer 2.1 in 30 seconds: the live home dashboard, the 12-check diagnosis, the upload shaper taking ping under upload from 180 ms to 36 ms, and Game Mode turning itself on when a game starts" width="100%"></a>
+  <br>
+  <sub><a href="docs/media/netoptimizer-2.1.mp4"><b>Watch the 30-second film with sound</b></a> (MP4, 1080p, 60 fps) · made by <b>ZeroVis_</b></sub>
 </p>
 
 ## Objectives
@@ -295,6 +297,16 @@ that nothing overflows. Neither changes anything on your PC.
 * **Details of any error:** `logs\netopt.log`.
 
 </details>
+
+## Credits
+
+NetOptimizer and its launch film are made by **ZeroVis_**.
+
+The film's screens show demo data (made-up network names and addresses), apart from the
+upload-shaper chart, which is a real measurement. Music: "Happy Beats / Business Moves Vol. 12" by
+Sascha Ende ([ende.app](https://ende.app)), licensed
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Sound effects:
+[Kenney](https://kenney.nl) (CC0).
 
 ## License
 
